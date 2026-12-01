@@ -5,7 +5,7 @@ for i in phrase:
     if i == "A" or i == "a":
         print("X", end='')
     else:
-        print(char, end='')
+        print(i, end='')
 
 # Don't delete this print statement!
 print()
