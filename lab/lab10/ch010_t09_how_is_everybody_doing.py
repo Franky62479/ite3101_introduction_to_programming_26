@@ -65,5 +65,4 @@ def get_class_average(class_list: List[dict]) -> float:
     return average(results)
 
 # Add code below!
-print(class_avg)
 print(get_letter_grade(class_avg))
