@@ -1,4 +1,4 @@
-def plane_ride_cost(city):
+def plane_ride_cost(city:int)->int:
     if city == "Charlotte":
         return 183
     elif city == "Tampa":
