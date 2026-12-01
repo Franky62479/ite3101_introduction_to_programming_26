@@ -1,15 +1,15 @@
 lloyd = {
     "name": "Lloyd",
     "homework": [],
-    "quizzes": [88.0, 40.0, 94.0],
-    "tests": [75.0, 90.0]
+    "quizzes": [],
+    "tests": []
 }
 
 alice = {
     "name": "Alice",
-    "homework": [100.0, 92.0, 98.0, 100.0],
-    "quizzes": [82.0, 83.0, 91.0],
-    "tests": [89.0, 97.0]
+    "homework": [],
+    "quizzes": [],
+    "tests": []
 }
 
 tyler = {
