@@ -2,6 +2,6 @@ def product(lst):
     result = 1
     
     for n in lst:
-        result =re * n
+        result *= n
     
-    return result
+    return resultifgjjfgfh
