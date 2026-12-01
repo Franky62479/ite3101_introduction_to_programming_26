@@ -18,6 +18,6 @@ tyler = {
 }
 
 
-def average(numbers: List[float]) -> float:
+def average(numbers:float) -> float:
     total = sum(numbers)
     return total / len(numbers)
