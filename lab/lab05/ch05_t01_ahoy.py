@@ -1,5 +1,3 @@
-print("Pig Latin")
-
 pyg = "ay"
 original = input("Enter a word: ")
 
