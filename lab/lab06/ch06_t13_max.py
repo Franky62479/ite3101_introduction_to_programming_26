@@ -2,4 +2,4 @@
 
 maximum = None
 
-print(max)
+print(max())
