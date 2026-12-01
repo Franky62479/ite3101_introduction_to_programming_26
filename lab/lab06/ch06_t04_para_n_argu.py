@@ -3,4 +3,4 @@ def power(base:int, exponent:int)->int: # Add your parameters here!
     print("%d to the power of %d is %d." % (base, exponent, result))
 
 
-power(1,2)  # Add your arguments here!
+power(37,4)  # Add your arguments here!
