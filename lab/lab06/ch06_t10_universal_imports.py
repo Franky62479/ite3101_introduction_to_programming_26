@@ -1,2 +1,2 @@
 # Import *everything* from the math module on line 3!
-from module math import *
+from module.math import *
