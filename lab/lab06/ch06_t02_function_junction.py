@@ -6,6 +6,3 @@ def spam():
     """Print Eggs"""
     print("Eggs!")
 # Define the spam function above this line.
-def spam():
-    """Print Eggs"""
-    print("Eggs!")
