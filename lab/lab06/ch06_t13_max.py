@@ -1,5 +1,5 @@
 # Set maximum to the max value of any set of numbers on line 3!
 
-maximum = None
+maximum = max(1, 5, 9, 3, 7)
 
 print(maximum)
