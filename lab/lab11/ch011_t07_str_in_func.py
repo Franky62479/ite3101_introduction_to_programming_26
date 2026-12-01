@@ -1,5 +1,7 @@
 n = "Hello"
 # Your function here!
+def string_function(s):
+    return s + 'world'
 
 
 def string_function(s):
