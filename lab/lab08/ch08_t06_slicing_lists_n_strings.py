@@ -1,7 +1,7 @@
 animals = "catdogfrog"
 
 # The first three characters of animals
-cat = []
+cat = [0:]
 
 # The fourth through sixth characters
 dog = animals[3:6]
