@@ -1,1 +1,1 @@
-print("Pig Latin")fbfbf
+print("Pig Latin")
