@@ -2,4 +2,4 @@
 
 maximum = None
 
-print(max(1, 5, 9, 3, 7))
+print(maximum)
