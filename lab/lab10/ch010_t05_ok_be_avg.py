@@ -17,6 +17,7 @@ tyler = {
     "tests": [100.0, 100.0]
 }
 
+
 def average(numbers: List[float]) -> float:
     total = sum(numbers)
     return total / len(numbers)
