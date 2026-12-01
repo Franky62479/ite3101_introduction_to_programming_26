@@ -11,5 +11,6 @@ stock = {
     "pear": 15,
 }
 for key in prices:
-    if key == "apple":
-        print(prices)
+    print(key)
+    print("price: %s" % prices[key])
+    print("stock: %s" % stock[key])
