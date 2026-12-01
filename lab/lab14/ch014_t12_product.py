@@ -4,4 +4,4 @@ def product(lst):
     for n in lst:
         result *= n
     
-    return resultifgjjfgfh
+    return result
